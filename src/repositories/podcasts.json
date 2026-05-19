@@ -1,0 +1,56 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "Neymar Jr Especial",
+    "videoId": "a1B2c3D4",
+    "categories": ["futebol", "esporte", "entretenimento"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "Mano Brown no Podpah",
+    "videoId": "x9Y8z7W6",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "ciência sem fim",
+    "episode": "Buracos Negros Explicados",
+    "videoId": "k3L9mN0P",
+    "categories": ["ciência", "astronomia", "tecnologia"]
+  },
+  {
+    "podcastName": "os sócios",
+    "episode": "Como Criar um Negócio Milionário",
+    "videoId": "q8R7s6T5",
+    "categories": ["negócios", "empreendedorismo", "marketing"]
+  },
+  {
+    "podcastName": "à deriva",
+    "episode": "Histórias Paranormais",
+    "videoId": "u1V2w3X4",
+    "categories": ["mistério", "terror", "entretenimento"]
+  }
+]
